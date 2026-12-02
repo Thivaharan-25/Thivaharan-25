@@ -1,0 +1,147 @@
+{
+  "username": "Thivaharan-25",
+  "name": "Aravinthan Thivaharan",
+  "headline": "Project Coordinator at Unicom Incubator",
+  "subheadline": "Full-stack web development with .NET, Angular and React Native",
+  "location": "Jaffna, Sri Lanka",
+
+  "status_focus": ".NET and Angular",
+  "status_focus_sub": "multi-tenant SaaS",
+
+  "contacts": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/aravinthan-thivaharan-44a85a371/",
+      "logo": "linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "url": "https://mail.google.com/mail/?view=cm&fs=1&to=athivaharan9@gmail.com",
+      "icon": "mail"
+    }
+  ],
+
+  "focus": [
+    {
+      "title": "Backend APIs with .NET",
+      "icon": "server",
+      "body": "ASP.NET Core APIs built in clean layers (Api, Application, Domain, Infrastructure) on SQL Server."
+    },
+    {
+      "title": "Multi-tenant SaaS",
+      "icon": "building-2",
+      "body": "Tenant isolation with SQL Server row-level security and HTTPS-only authentication flows."
+    },
+    {
+      "title": "Angular frontends",
+      "icon": "layout-dashboard",
+      "body": "Angular apps with NgRx Signals and SignalR real-time updates, tested with Vitest and Playwright."
+    },
+    {
+      "title": "Mobile apps",
+      "icon": "smartphone",
+      "body": "React Native and Expo apps backed by Supabase, with maps, payments and multi-language support."
+    }
+  ],
+
+  "stack": [
+    {
+      "title": "Backend",
+      "icon": "server",
+      "items": [
+        {"name": "C#", "logo": "csharp"},
+        {"name": ".NET", "logo": "dotnetcore"},
+        {"name": "SQL Server", "logo": "microsoftsqlserver"},
+        {"name": "Docker", "logo": "docker"}
+      ]
+    },
+    {
+      "title": "Frontend",
+      "icon": "layout-dashboard",
+      "items": [
+        {"name": "TypeScript", "logo": "typescript"},
+        {"name": "Angular", "logo": "angular"},
+        {"name": "RxJS", "logo": "rxjs"},
+        {"name": "JavaScript", "logo": "javascript"}
+      ],
+      "chips": ["NgRx Signals", "SignalR", "HTML", "CSS / SCSS"]
+    },
+    {
+      "title": "Mobile and data",
+      "icon": "smartphone",
+      "items": [
+        {"name": "React Native", "logo": "react"},
+        {"name": "Expo", "logo": "expo"},
+        {"name": "Supabase", "logo": "supabase"},
+        {"name": "PostgreSQL", "logo": "postgresql"}
+      ]
+    },
+    {
+      "title": "Testing and tools",
+      "icon": "shield-check",
+      "items": [
+        {"name": "Playwright", "logo": "playwright"},
+        {"name": "Vitest", "logo": "vitest"},
+        {"name": "Git", "logo": "git"},
+        {"name": "Python", "logo": "python"}
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "repo": "hrms-wms-2026/HRMS-Backend-v1",
+      "title": "Crownus HRMS - Backend",
+      "description": "Multi-tenant HR platform API in ASP.NET Core with clean architecture, SQL Server row-level security for tenant isolation, and unit, integration and architecture tests.",
+      "status": "In development",
+      "tech": ["C#", "ASP.NET Core", "SQL Server", "Docker"]
+    },
+    {
+      "repo": "hrms-wms-2026/Hrms--Web-application---front-end---v1",
+      "title": "Crownus HRMS - Web App",
+      "description": "Customer web app for the HR platform, built with Angular, NgRx Signals and SignalR, with Leaflet maps and Vitest and Playwright tests.",
+      "status": "In development",
+      "tech": ["Angular", "TypeScript", "NgRx", "SignalR"]
+    },
+    {
+      "repo": "Thivaharan-25/Thamili",
+      "title": "Thamili",
+      "description": "React Native and Expo mobile commerce app with Supabase, Stripe payments, Mapbox maps and multi-language support.",
+      "status": "In development",
+      "tech": ["React Native", "Expo", "Supabase", "Stripe"]
+    },
+    {
+      "repo": "Thivaharan-25/Project-bank",
+      "title": "Project Bank",
+      "description": "Early learning project: a console-based mini bank system written in Python.",
+      "status": "Archived",
+      "tech": ["Python"]
+    }
+  ],
+
+  "building": [
+    {
+      "title": "Crownus HRMS",
+      "phase": "In development",
+      "summary": "Multi-tenant HR platform: ASP.NET Core API and Angular web app.",
+      "repos": [
+        "hrms-wms-2026/HRMS-Backend-v1",
+        "hrms-wms-2026/Hrms--Web-application---front-end---v1"
+      ]
+    }
+  ],
+  "learning": [],
+
+  "hide_repos": [
+    "Thivaharan-25/OneVo-HR",
+    "Thivaharan-25/POC-multi-tenant-onevo"
+  ],
+  "activity_owners": ["Thivaharan-25", "hrms-wms-2026"],
+  "language_extra_repos": [
+    "hrms-wms-2026/HRMS-Backend-v1",
+    "hrms-wms-2026/Hrms--Web-application---front-end---v1"
+  ],
+  "articles": []
+}
