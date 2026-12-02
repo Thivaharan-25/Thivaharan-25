@@ -79,7 +79,7 @@ I'm a tech enthusiast from Jaffna, Sri Lanka. I care about software development,
 
 <!-- PROFILE:ANALYTICS:START -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/analytics/stats-dark.svg"><img src="assets/analytics/stats-light.svg" width="100%" alt="Public repos: 10. Stars on my repos: 1. Followers: 0. Contributions in the last 12 months: 1884."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/analytics/stats-dark.svg"><img src="assets/analytics/stats-light.svg" width="100%" alt="Public repos: 11. Stars on my repos: 1. Followers: 0. Contributions in the last 12 months: 1886."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/analytics/languages-dark.svg"><img src="assets/analytics/languages-light.svg" width="100%" alt="Languages: C# 56.9%, TypeScript 29.6%, JavaScript 6.7%, HTML 4.3%, CSS 1.9%, PLpgSQL 0.3%, Python 0.3%"></picture>
 </p>
 <!-- PROFILE:ANALYTICS:END -->
