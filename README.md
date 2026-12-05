@@ -79,8 +79,8 @@ I'm a tech enthusiast from Jaffna, Sri Lanka. I care about software development,
 
 <!-- PROFILE:ANALYTICS:START -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/analytics/stats-dark.svg"><img src="assets/analytics/stats-light.svg" width="100%" alt="Public repos: 11. Stars on my repos: 1. Followers: 0. Contributions in the last 12 months: 1962."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/analytics/languages-dark.svg"><img src="assets/analytics/languages-light.svg" width="100%" alt="Languages: C# 57.8%, TypeScript 29.1%, JavaScript 6.5%, HTML 4.2%, CSS 1.9%, PLpgSQL 0.3%, Python 0.2%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/analytics/stats-dark.svg"><img src="assets/analytics/stats-light.svg" width="100%" alt="Public repos: 11. Stars on my repos: 1. Followers: 0. Contributions in the last 12 months: 1998."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/analytics/languages-dark.svg"><img src="assets/analytics/languages-light.svg" width="100%" alt="Languages: C# 57.9%, TypeScript 29.0%, JavaScript 6.4%, HTML 4.2%, CSS 1.9%, PLpgSQL 0.3%, Python 0.2%, Other 0.1%"></picture>
 </p>
 <!-- PROFILE:ANALYTICS:END -->
 
@@ -89,19 +89,19 @@ I'm a tech enthusiast from Jaffna, Sri Lanka. I care about software development,
 <!-- PROFILE:ACTIVITY:START -->
 | Date | Activity |
 |---|---|
-| 2026-12-03 | Pushed to [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) |
-| 2026-12-02 | Pushed to [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) |
 | 2026-12-03 | Pushed to [hrms-wms-2026/Hrms--Web-application---front-end---v1](https://github.com/hrms-wms-2026/Hrms--Web-application---front-end---v1) |
-| 2026-12-02 | Pushed to [hrms-wms-2026/Hrms--Web-application---front-end---v1](https://github.com/hrms-wms-2026/Hrms--Web-application---front-end---v1) |
-| 2026-11-30 | Pushed to [hrms-wms-2026/HRMS-Platform-Administration-Front-End-v1](https://github.com/hrms-wms-2026/HRMS-Platform-Administration-Front-End-v1) |
+| 2026-12-05 | Pull request in [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) |
+| 2026-12-03 | Pushed to [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) |
+| 2026-12-04 | Pushed to [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) |
+| 2026-12-04 | Pull request in [hrms-wms-2026/Hrms--Web-application---front-end---v1](https://github.com/hrms-wms-2026/Hrms--Web-application---front-end---v1) |
 
 **Recently pushed repositories**
 
-- [hrms-wms-2026/Hrms--Web-application---front-end---v1](https://github.com/hrms-wms-2026/Hrms--Web-application---front-end---v1) &middot; TypeScript &middot; last push 2026-12-03
-- [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) &middot; C\# &middot; last push 2026-12-03
-- [hrms-wms-2026/HRMS-Platform-Administration-Front-End-v1](https://github.com/hrms-wms-2026/HRMS-Platform-Administration-Front-End-v1) &middot; TypeScript &middot; last push 2026-12-03
+- [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) &middot; C\# &middot; last push 2026-12-05
+- [hrms-wms-2026/Hrms--Web-application---front-end---v1](https://github.com/hrms-wms-2026/Hrms--Web-application---front-end---v1) &middot; TypeScript &middot; last push 2026-12-05
 - [Thivaharan-25/final\_frontend](https://github.com/Thivaharan-25/final_frontend) &middot; TypeScript &middot; last push 2026-05-13
 - [Thivaharan-25/Thamili\_KB](https://github.com/Thivaharan-25/Thamili_KB) &middot; last push 2026-05-05
+- [Thivaharan-25/HR-demo1](https://github.com/Thivaharan-25/HR-demo1) &middot; TypeScript &middot; last push 2026-04-20
 <!-- PROFILE:ACTIVITY:END -->
 
 <!-- PROFILE:RELEASES:START -->
@@ -111,5 +111,5 @@ I'm a tech enthusiast from Jaffna, Sri Lanka. I care about software development,
 <!-- PROFILE:ARTICLES:END -->
 
 <!-- PROFILE:STAMP:START -->
-<p align="center"><sub>Cards and activity are generated from the public GitHub API by <a href="scripts/build_profile.py">a script</a> that runs daily. Data last changed 2026-12-04.</sub></p>
+<p align="center"><sub>Cards and activity are generated from the public GitHub API by <a href="scripts/build_profile.py">a script</a> that runs daily. Data last changed 2026-12-05.</sub></p>
 <!-- PROFILE:STAMP:END -->
