@@ -89,16 +89,16 @@ I'm a tech enthusiast from Jaffna, Sri Lanka. I care about software development,
 <!-- PROFILE:ACTIVITY:START -->
 | Date | Activity |
 |---|---|
+| 2026-12-14 | Pushed to [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) |
 | 2026-12-14 | Pushed to [hrms-wms-2026/Hrms--Web-application---front-end---v1](https://github.com/hrms-wms-2026/Hrms--Web-application---front-end---v1) |
-| 2026-12-14 | Pull request in [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) |
 | 2026-12-11 | Pushed to [hrms-wms-2026/Hrms--Web-application---front-end---v1](https://github.com/hrms-wms-2026/Hrms--Web-application---front-end---v1) |
 | 2026-12-11 | Pushed to [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) |
 | 2026-12-09 | Pushed to [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) |
 
 **Recently pushed repositories**
 
-- [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) &middot; C\# &middot; last push 2026-12-14
-- [hrms-wms-2026/Hrms--Web-application---front-end---v1](https://github.com/hrms-wms-2026/Hrms--Web-application---front-end---v1) &middot; TypeScript &middot; last push 2026-12-14
+- [hrms-wms-2026/Hrms--Web-application---front-end---v1](https://github.com/hrms-wms-2026/Hrms--Web-application---front-end---v1) &middot; TypeScript &middot; last push 2026-12-15
+- [hrms-wms-2026/HRMS-Backend-v1](https://github.com/hrms-wms-2026/HRMS-Backend-v1) &middot; C\# &middot; last push 2026-12-15
 - [Thivaharan-25/final\_frontend](https://github.com/Thivaharan-25/final_frontend) &middot; TypeScript &middot; last push 2026-05-13
 - [Thivaharan-25/Thamili\_KB](https://github.com/Thivaharan-25/Thamili_KB) &middot; last push 2026-05-05
 - [Thivaharan-25/HR-demo1](https://github.com/Thivaharan-25/HR-demo1) &middot; TypeScript &middot; last push 2026-04-20
@@ -111,5 +111,5 @@ I'm a tech enthusiast from Jaffna, Sri Lanka. I care about software development,
 <!-- PROFILE:ARTICLES:END -->
 
 <!-- PROFILE:STAMP:START -->
-<p align="center"><sub>Cards and activity are generated from the public GitHub API by <a href="scripts/build_profile.py">a script</a> that runs daily. Data last changed 2026-12-14.</sub></p>
+<p align="center"><sub>Cards and activity are generated from the public GitHub API by <a href="scripts/build_profile.py">a script</a> that runs daily. Data last changed 2026-12-15.</sub></p>
 <!-- PROFILE:STAMP:END -->
